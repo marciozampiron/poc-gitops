@@ -1,6 +1,6 @@
-# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-frontend/commit/adebe53961a3c0368e21f500a1c3f0818f250c25
+# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-frontend/commit/c60ec6051e29982965e0fc49f8ec2f3debc1b9c7
 # Promover = copiar esta pasta (version/) para o proximo ambiente, via PR.
 resources:
-  - https://github.com/marciozampiron/vitrine-frontend//k8s/base?ref=adebe53961a3c0368e21f500a1c3f0818f250c25
+  - https://github.com/marciozampiron/vitrine-frontend//k8s/base?ref=c60ec6051e29982965e0fc49f8ec2f3debc1b9c7
 images:
-  - {name: vitrine-frontend, newName: 10.96.0.50:5000/vitrine-frontend, newTag: "adebe53961a3"}
+  - {name: vitrine-frontend, newName: 10.96.0.50:5000/vitrine-frontend, newTag: "c60ec6051e29"}
