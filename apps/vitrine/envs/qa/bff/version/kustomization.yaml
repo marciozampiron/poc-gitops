@@ -1,6 +1,6 @@
-# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-bff/commit/512a7d166c3fc450e16235b486822045ce6cb98d
+# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-bff/commit/8cac7579c7a766dcfcbbfc5c6c67a4b3608e8a7e
 # Promover = copiar esta pasta (version/) para o proximo ambiente, via PR.
 resources:
-  - https://github.com/marciozampiron/vitrine-bff//k8s/base?ref=512a7d166c3fc450e16235b486822045ce6cb98d
+  - https://github.com/marciozampiron/vitrine-bff//k8s/base?ref=8cac7579c7a766dcfcbbfc5c6c67a4b3608e8a7e
 images:
-  - {name: vitrine-bff, newName: 10.96.0.50:5000/vitrine-bff, newTag: "512a7d166c3f"}
+  - {name: vitrine-bff, newName: 10.96.0.50:5000/vitrine-bff, newTag: "8cac7579c7a7"}
