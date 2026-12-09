@@ -1,0 +1,9 @@
+# Configuracao de qa para vitrine/frontend (replicas, host, limites).
+# A versao (imagem + manifestos) fica em version/ e e gravada pela esteira.
+resources: [version]
+replicas:
+  - {name: vitrine-frontend, count: 1}
+patches:
+  - target: {kind: Ingress}
+    patch: |-
+      - {op: replace, path: /spec/rules/0/host, value: vitrine-qa.localhost}

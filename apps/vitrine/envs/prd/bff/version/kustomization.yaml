@@ -1,0 +1,6 @@
+# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-bff/commit/b2fcc62b4e79028dfc372e09554b02b28dccda2d
+# Promover = copiar esta pasta (version/) para o proximo ambiente, via PR.
+resources:
+  - https://github.com/marciozampiron/vitrine-bff//k8s/base?ref=b2fcc62b4e79028dfc372e09554b02b28dccda2d
+images:
+  - {name: vitrine-bff, newName: 10.96.0.50:5000/vitrine-bff, newTag: "b2fcc62b4e79"}

@@ -1,0 +1,7 @@
+# Configuracao de dev para vitrine/bff (replicas, host, limites).
+# A versao (imagem + manifestos) fica em version/ e e gravada pela esteira.
+resources: [version]
+patches:
+  - target: {kind: Ingress}
+    patch: |-
+      - {op: replace, path: /spec/rules/0/host, value: vitrine-dev.localhost}

@@ -1,0 +1,5 @@
+# Configuracao de prd para vitrine/frontend (replicas, host, limites).
+# A versao (imagem + manifestos) fica em version/ e e gravada pela esteira.
+resources: [version]
+replicas:
+  - {name: vitrine-frontend, count: 2}

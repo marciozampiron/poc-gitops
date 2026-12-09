@@ -1,0 +1,6 @@
+# Gerado pela esteira a partir de https://github.com/marciozampiron/vitrine-frontend/commit/adebe53961a3c0368e21f500a1c3f0818f250c25
+# Promover = copiar esta pasta (version/) para o proximo ambiente, via PR.
+resources:
+  - https://github.com/marciozampiron/vitrine-frontend//k8s/base?ref=adebe53961a3c0368e21f500a1c3f0818f250c25
+images:
+  - {name: vitrine-frontend, newName: 10.96.0.50:5000/vitrine-frontend, newTag: "adebe53961a3"}
